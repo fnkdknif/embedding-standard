@@ -1,0 +1,1 @@
+embedding stadard.zip
